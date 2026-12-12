@@ -92,7 +92,11 @@ kubectl get namespace gitops-e2e >/dev/null ||
   { echo "Rejouer d'abord l'e2e du Lab 6 (dépôt Git gitops-e2e)" >&2; exit 1; }
 kubectl -n gitops-e2e port-forward svc/git-server "${GIT_PORT}:9418" >/dev/null 2>&1 &
 PIDS+=($!)
-sleep 3
+# Le port-forward peut mettre plus de 3 s à s'ouvrir sur un poste chargé
+for _ in $(seq 1 30); do
+  git ls-remote "git://localhost:${GIT_PORT}/mlops-cours-2026.git" >/dev/null 2>&1 && break
+  sleep 2
+done
 git remote get-url e2e >/dev/null 2>&1 ||
   git remote add e2e "git://localhost:${GIT_PORT}/mlops-cours-2026.git"
 git pull -q --rebase e2e main

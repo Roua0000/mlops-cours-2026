@@ -128,7 +128,11 @@ k get namespace gitops-e2e > /dev/null ||
 k -n gitops-e2e port-forward svc/git-server "${GIT_PORT}:9418" > /dev/null 2>&1 &
 PF_GIT=$!
 trap 'kill "$PF_GIT" 2> /dev/null || true' EXIT
-sleep 3
+# Le port-forward peut mettre plus de 3 s à s'ouvrir sur un poste chargé
+for _ in $(seq 1 30); do
+  git ls-remote "git://localhost:${GIT_PORT}/mlops-cours-2026.git" >/dev/null 2>&1 && break
+  sleep 2
+done
 git remote get-url e2e > /dev/null 2>&1 ||
   git remote add e2e "git://localhost:${GIT_PORT}/mlops-cours-2026.git"
 git "${GIT_ID[@]}" pull -q --rebase --autostash e2e main
