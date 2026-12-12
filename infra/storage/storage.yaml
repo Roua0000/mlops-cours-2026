@@ -85,6 +85,8 @@ spec:
         fsGroup: 1000
         seccompProfile:
           type: RuntimeDefault
+      # Le Service « s3 » injecterait S3_PORT=tcp://… que SeaweedFS lit comme -s3.port : on coupe ces variables.
+      enableServiceLinks: false
       containers:
         - name: seaweedfs
           image: ghcr.io/chrislusf/seaweedfs:4.48
