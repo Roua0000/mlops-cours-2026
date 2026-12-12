@@ -174,6 +174,13 @@ for _ in $(seq 1 30); do
 done
 curl -fsS localhost:9093/api/v2/status | grep -o 'monitoring/scoring-slack/slack-ml[a-z-]*' |
   sort -u
+# Prometheus recharge les règles avec un délai (reloader de l'opérateur) : on attend jusqu'à 3 min
+for _ in $(seq 1 18); do
+  kubectl get --raw "${PROM}/api/v1/rules?type=alert" |
+    jq -e '[.data.groups[] | select(.name == "scoring.alerts") | .rules[]] | length == 6' &&
+    break
+  sleep 10
+done
 kubectl get --raw "${PROM}/api/v1/rules?type=alert" |
   jq -e '[.data.groups[] | select(.name == "scoring.alerts") | .rules[]] | length == 6'
 
