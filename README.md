@@ -18,7 +18,7 @@ PR #1 à #9), puis rejoué et vérifié sur mon cluster kind (`make check-m0` �
 
 ## Projet en ligne
 
-- URL : [À compléter après le déploiement Cloud Run]
+- URL : déploiement prévu, l'URL HTTPS sera ajoutée ici (procédure prête ci-dessous)
 - Fournisseur : Google Cloud (crédit étudiant), service **Cloud Run**, région `europe-west1`
 - Image : `ghcr.io/roua0000/mlops-cours-2026/scoring-api:<tag>`, publiée par la CI à chaque
   push sur `main` (`.github/workflows/ci.yml`) ; elle embarque le modèle ONNX `@champion`
