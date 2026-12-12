@@ -102,7 +102,15 @@ log "Runtimes de modèles (ClusterServingRuntimes : sklearn, triton, ...)"
 # contrôleur llmisvc : il doit tourner pendant l'apply (relance après KSERVE_LIGHT=1).
 k -n kserve scale deploy/llmisvc-controller-manager --replicas=1
 k -n kserve rollout status deploy/llmisvc-controller-manager --timeout=300s
-retry 6 k apply --server-side --force-conflicts -f "${KSERVE_URL}/kserve-cluster-resources.yaml"
+# Les LLMInferenceServiceConfig (fonctions LLM, inutiles au cours) sont refusées par le webhook
+# llmisvc sur certains clusters (« failed to merge config ») : on les retire en mode léger.
+CR_FILE=$(mktemp)
+curl -fsSL "${KSERVE_URL}/kserve-cluster-resources.yaml" -o "${CR_FILE}"
+if [ "${KSERVE_LIGHT:-1}" = "1" ]; then
+  awk 'BEGIN{RS="\n---\n"; ORS="\n---\n"} !/kind: LLMInferenceServiceConfig/' "${CR_FILE}" > "${CR_FILE}.light"
+  mv "${CR_FILE}.light" "${CR_FILE}"
+fi
+retry 6 k apply --server-side --force-conflicts -f "${CR_FILE}"
 
 if [ "${KSERVE_LIGHT:-1}" = "1" ]; then
   # Contrôleurs des LLMInferenceService et du cache LocalModel : non utilisés dans
