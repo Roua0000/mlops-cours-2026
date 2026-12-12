@@ -152,7 +152,7 @@ git add k8s/rbac-scoring.yaml "$OVERLAY"
 git "${GIT_ID[@]}" commit -qm "feat(k8s): ServiceAccount minimal scoring-sa pour l'API de prod (Lab 8)" ||
   true
 git push -q e2e HEAD:main
-k annotate application scoring-prod -n argocd argocd.argoproj.io/refresh=normal --overwrite
+k annotate applications.argoproj.io scoring-prod -n argocd argocd.argoproj.io/refresh=normal --overwrite
 k wait isvc/scoring-model -n "$NS" --timeout=300s \
   --for=jsonpath='{.spec.predictor.serviceAccountName}'=scoring-sa
 k wait --for=condition=Ready "isvc/scoring-model" -n "$NS" --timeout=300s
