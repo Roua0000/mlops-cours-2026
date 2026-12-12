@@ -35,5 +35,5 @@ pour le socle (une seule suffit, mais choisissez une vraie décision) :
 |---|---|---|---|---|
 | [0000](0000-modele.md) | Modèle d'ADR (non compté) | — | — | — |
 | 0001 | [À compléter] | | | |
-| 0002 | [À compléter] | | | |
+| [0002](0002-batch-scoring-job-kubernetes.md) | Scorer les fichiers avec un Job Kubernetes | proposé | extension ext/batch-scoring | @Roua0000 |
 | 0003 | [À compléter] | | | |
