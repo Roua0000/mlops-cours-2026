@@ -111,3 +111,13 @@ def test_coherence_avec_l_api(requests_csv, mini_model, api, tmp_path):
     assert body["threshold"] == pytest.approx(threshold)
     np.testing.assert_allclose(preds["probability"], api_proba, atol=1e-5)
     np.testing.assert_array_equal(preds["prediction"], api_pred)
+
+
+def test_pushgateway_injoignable_ne_fait_pas_echouer(
+    requests_csv, mini_model, tmp_path, monkeypatch
+):
+    monkeypatch.setenv("PUSHGATEWAY_URL", "http://pushgateway.invalid:9091")
+    proba, version, threshold = _model(mini_model)
+    summary = run(str(requests_csv), str(tmp_path / "out"), proba, version, threshold)
+    assert summary["pushed_to_pushgateway"] is False
+    assert (tmp_path / "out" / "predictions.csv").exists()

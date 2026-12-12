@@ -231,8 +231,12 @@ def push_metrics(summary: dict[str, Any], job: str = "scoring-batch") -> bool:
         method="PUT",
         headers={"Content-Type": "text/plain; version=0.0.4"},
     )
-    with urllib.request.urlopen(req, timeout=10):
-        return True
+    try:
+        with urllib.request.urlopen(req, timeout=10):
+            return True
+    except OSError as exc:  # Pushgateway absent ou injoignable : le job ne doit pas échouer
+        print(json.dumps({"event": "pushgateway_unreachable", "url": url, "error": str(exc)}))
+        return False
 
 
 # ------------------------------------------------------------------------ le job
