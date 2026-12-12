@@ -32,7 +32,7 @@ spec:
       containers:
         - name: score
           image: localhost:5001/scoring-batch:1.0.0
-          imagePullPolicy: IfNotPresent
+          imagePullPolicy: Always  # même tag reconstruit : relire le registry local
           args: ["--input", "$(INPUT_URI)", "--output", "$(OUTPUT_URI)",
                  "--chunksize", "$(CHUNKSIZE)"]
           envFrom:
