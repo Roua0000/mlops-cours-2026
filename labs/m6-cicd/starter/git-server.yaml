@@ -32,13 +32,15 @@ spec:
             - {name: repos, mountPath: /srv/git}
       containers:
         - name: git-daemon
-          image: alpine/git:v2.52.0  # ENTRYPOINT ["git"]
-          args: ["daemon", "--reuseaddr", "--export-all", "--enable=receive-pack",
-                 "--base-path=/srv/git", "/srv/git"]
+          image: alpine/git:v2.52.0
+          # Depuis alpine/git v2.52, git-daemon est un paquet séparé : on l'installe au démarrage.
+          command: ["sh", "-c"]
+          args: ["apk add --no-cache git-daemon >/dev/null && exec git daemon --reuseaddr --export-all --enable=receive-pack --base-path=/srv/git /srv/git"]
           ports:
             - {name: git, containerPort: 9418}
           readinessProbe:
             tcpSocket: {port: 9418}
+            initialDelaySeconds: 5
           resources:
             requests: {cpu: 10m, memory: 16Mi}
             limits: {cpu: 500m, memory: 128Mi}
