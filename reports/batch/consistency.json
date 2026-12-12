@@ -1,0 +1,8 @@
+{
+  "rows": 50,
+  "same_decision": 50,
+  "max_probability_gap": 5.293502807479644e-07,
+  "batch_model_version": "13",
+  "api_model_version": "13",
+  "ok": true
+}
