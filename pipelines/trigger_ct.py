@@ -193,16 +193,36 @@ def promoted_version(run_id: str) -> str | None:
     return champion.version if champion.tags.get("kfp_run_id") == run_id else None
 
 
+def wait_run(run_id: str, timeout: int = 3600):
+    """Attend la fin du run KFP en survivant aux coupures du port-forward (localhost:8080).
+
+    Un `kubectl port-forward` tombe dès que le pod ml-pipeline-ui redémarre ou que le poste
+    est chargé : on réessaie tant que l'erreur est une erreur de connexion.
+    """
+    import kfp
+
+    deadline = time.time() + timeout
+    while True:
+        try:
+            left = max(60, int(deadline - time.time()))
+            return kfp.Client(host=KFP_HOST).wait_for_run_completion(run_id, timeout=left)
+        except Exception as exc:
+            transient = any(k in repr(exc) for k in ("MaxRetryError", "Connection", "Timeout"))
+            if not transient or time.time() > deadline:
+                raise
+            print(f"Run {run_id} : KFP injoignable ({KFP_HOST}), réessai dans 15 s", flush=True)
+            time.sleep(15)
+
+
 def follow(run_id: str, event: DriftEvent) -> None:
     """En arrière-plan : attend la fin du run, puis met en production si promotion."""
-    import kfp
 
     from pipelines import gitops
 
     entry = {"run_id": run_id, "source": event.source, "state": "RUNNING"}
     STATE["history"].append(entry)
     try:
-        run = kfp.Client(host=KFP_HOST).wait_for_run_completion(run_id, timeout=3600)
+        run = wait_run(run_id, timeout=3600)
         entry["state"] = str(run.state)
         version = promoted_version(run_id) if entry["state"] == "SUCCEEDED" else None
         entry["promoted_version"] = version
