@@ -34,6 +34,6 @@ pour le socle (une seule suffit, mais choisissez une vraie décision) :
 | N° | Titre | Statut | Périmètre | Auteur |
 |---|---|---|---|---|
 | [0000](0000-modele.md) | Modèle d'ADR (non compté) | — | — | — |
-| 0001 | [À compléter] | | | |
-| 0002 | [À compléter] | | | |
+| [0001](0001-seuil-de-decision-cout-metier.md) | Fixer le seuil de décision par la matrice de coûts | proposé | socle | @Roua0000 |
+| [0002](0002-batch-scoring-job-kubernetes.md) | Scorer les fichiers avec un Job Kubernetes | proposé | extension ext/batch-scoring | @Roua0000 |
 | 0003 | [À compléter] | | | |

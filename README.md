@@ -1,57 +1,114 @@
-# Cours MLOps — repo du cours (2026)
+# Scoring de crédit — Roua Khmakhem (binôme avec @majdoub02)
 
-Repo de travail du cours **Machine Learning Operations** (36 h, cycle ingénieur informatique).
-Vous le copiez au Lab 0 et vous y travaillez **jusqu'à la soutenance** : chaque lab y ajoute
-une brique, et le résultat final est votre mini-projet.
+Un modèle de risque de crédit (Statlog German Credit) mené du notebook à la production :
+données versionnées, pipeline orchestré, gates de validation, service KServe avec canary,
+CI/CD GitOps, monitoring, gouvernance, et scoring batch des fichiers de demandes.
 
-> [!NOTE]
-> **En binôme**, deux organisations au choix : un repo commun (un membre le crée à partir de
-> celui-ci, bouton **Use this template** ou fork, l'autre le clone) ou deux repos coordonnés
-> (chacun crée le sien). Ajoutez votre partenaire et l'enseignant comme collaborateurs.
-> Détails : Lab 0, étape 3.
+## Organisation du binôme
 
-## Démarrage
+Option B (deux repos coordonnés) :
+
+- https://github.com/Roua0000/mlops-cours-2026 (ce repo, @Roua0000)
+- https://github.com/majdoub02/mlops-cours-2026 (@majdoub02)
+- Repo de référence pour le déploiement cloud : [À confirmer par le binôme]
+
+Le socle (Labs 0 à 8) a été remis à niveau à partir des corrections officielles, de façon
+traçable (commits « Reprise traçable de la correction officielle upstream/solution/mX »,
+PR #1 à #9), puis rejoué et vérifié sur mon cluster kind (`make check-m0` … `make check-m8`).
+
+## Projet en ligne
+
+- URL : [À compléter après le déploiement Cloud Run]
+- Fournisseur : Google Cloud (crédit étudiant), service **Cloud Run**, région `europe-west1`
+- Image : `ghcr.io/roua0000/mlops-cours-2026/scoring-api:<tag>`, publiée par la CI à chaque
+  push sur `main` (`.github/workflows/ci.yml`) ; elle embarque le modèle ONNX `@champion`
+  et répond sur `/health`, `/predict`, `/metadata`, `/docs` (port 8000).
+
+Procédure de déploiement (console Google Cloud) : Cloud Run > Déployer un conteneur > URL de
+l'image ci-dessus > port du conteneur 8000 > « Autoriser l'accès public » > Créer.
+Équivalent en ligne de commande :
 
 ```bash
-git clone git@github.com:VOTRE_USER/mlops-cours-2026.git && cd mlops-cours-2026
-make prefetch    # avant la séance : images du socle (~3 Go)
-make up          # cluster kind + registry + stockage S3 (SeaweedFS) + MLflow
-make pf          # accès depuis le poste : S3 :8333, filer :8888, MLflow :5000
-uv sync          # environnement Python du cours (Python 3.12)
+gcloud run deploy scoring-api --project tomatoleaf-495419 --region europe-west1 \
+  --image ghcr.io/roua0000/mlops-cours-2026/scoring-api:<tag> --port 8000 \
+  --allow-unauthenticated --memory 512Mi --max-instances 2
 ```
 
-Puis suivez le [Lab 0](labs/m0-setup/README.md) jusqu'au bout : `make check-m0` n'est vert
-qu'une fois toutes ses étapes faites (bucket de test, smoke tests, premier commit).
+Mise à jour du modèle : un nouveau `@champion` → export ONNX (`packaging/model/`) → push sur
+`main` → la CI publie un nouveau tag → `gcloud run deploy … --image …:<nouveau tag>`.
 
-Prérequis : Docker, kind, kubectl, helm, k9s, uv, git (installés au Lab 0).
-**16 Go de RAM requis** à partir du Lab 2 (8 Go suffisent pour les Labs 0 et 1) : sinon,
-prévenez l'enseignant dès la première séance (poste de l'école, VM, ou binôme équipé).
+## Démarrage rapide
 
-## Contenu
+```bash
+git clone git@github.com:Roua0000/mlops-cours-2026.git && cd mlops-cours-2026
+cp .env.example .env && make up && make pf
+uv sync && uv run dvc repro && uv run dvc push
+make kfp && uv run python -m pipelines.scoring_pipeline      # pipeline orchestré (Lab 2-3)
+make kserve && kubectl apply -f serving/scoring-isvc-v1.yaml  # service en ligne (Lab 5)
+curl -s -H "Host: $(kubectl get isvc scoring-model -n scoring -o jsonpath='{.status.url}' | cut -d/ -f3)" \
+  localhost:30080/metadata
+```
 
-| Dossier | Rôle |
-|---|---|
-| `labs/` | Énoncés des 10 labs (0 à 9) et du mini-projet, scripts `check.sh` ([sommaire](labs/README.md)) |
-| `infra/` | Installation des briques (`versions.env` = versions de référence) |
-| `dataset.yaml`, `src/` | Contrat de données et code socle (credit scoring par défaut) |
-| `docs/` | Gabarits du mini-projet : journal, ADR, dataset card, rapport, soutenance, syllabus |
-| `rag/` | Projet Python isolé du Lab 9 (LLMOps) |
-| `tools/` | Générateur PDF des énoncés, vérificateur énoncé ↔ fichiers |
+## Cas d'usage
 
-Le reste (pipelines, API, manifests, monitoring…) est créé par vous, lab après lab.
+Une banque décide d'accorder ou de refuser un crédit à la consommation. Le modèle estime la
+probabilité qu'un demandeur soit un mauvais payeur ; au-dessus du seuil de décision, la
+demande est refusée ou envoyée en revue. Cas **à haut risque** au sens de l'AI Act
+(annexe III) : équité, explicabilité et traçabilité sont exigées
+([reports/compliance-ai-act.md](reports/compliance-ai-act.md)).
 
-## Le mini-projet en bref
+## Données
 
-Socle vérifié par `make check-m0` … `make check-m8` + une **extension personnelle** par étudiant
-+ soutenance de 25 minutes avec **défi en direct**. Jalons : J0 (fin S3), J1 (fin S8),
-J2 (fin S11), tag `final` 48 h avant la soutenance. Tout est dans
-[`labs/m10-capstone/README.md`](labs/m10-capstone/README.md).
+1 000 demandes de crédit (UCI Statlog German Credit, CC BY 4.0), 7 variables numériques et
+13 catégorielles. Cible `credit_risk`, classe positive `bad` (30 %). Attributs sensibles :
+âge (`<25` / `>=25`), `personal_status`, `foreign_worker`. Coûts : faux négatif 5, faux
+positif 1. Tout est décrit dans [dataset.yaml](dataset.yaml) ; fiche :
+[docs/dataset-card.md](docs/dataset-card.md).
 
-> [!TIP]
-> Au jalon J1, remplacez ce README par celui de votre projet (le sommaire du cours reste dans
-> `labs/README.md`).
+## Architecture
 
-## Signaler une erreur
+```text
+download -> DVC (S3 SeaweedFS) -> validation GX -> prepare -> train -> evaluate -> gate -> MLflow @champion
+   (KFP scoring-pipeline ; Airflow en comparaison)                                          |
+                                                                                export ONNX |
+GitHub Actions (lint, tests, image GHCR) -> commit GitOps -> Argo CD -> KServe (staging, prod canary)
+Prometheus / Grafana / Alertmanager / Loki  <- métriques et journaux de l'API ; CronJob Evidently (drift)
+Drift -> webhook -> pipeline de ré-entraînement (CT) -> gate -> @champion
+Job Kubernetes scoring-batch (extension) : fichier S3 -> @champion -> prédictions + rejets sur S3
+```
 
-Ouvrez une *issue* sur le repo du cours (`mlops-itbs-2026/mlops-cours-2026`) ; les corrections par
-pull request sont bienvenues, en particulier pour le troubleshooting et les versions d'outils.
+Décisions : [docs/adr/](docs/adr/README.md) — seuil de décision par la matrice de coûts
+([ADR-0001](docs/adr/0001-seuil-de-decision-cout-metier.md)), scoring batch par Job
+Kubernetes ([ADR-0002](docs/adr/0002-batch-scoring-job-kubernetes.md)).
+
+## Modèle et résultats
+
+Régression logistique (`C = 0.1`, `class_weight = balanced`), champion version 9.
+Sur le jeu de test (200 demandes, [reports/metrics.json](reports/metrics.json)) :
+
+| ROC AUC (primaire, gate 0,70) | Rappel `bad` | Précision `bad` | Seuil | Coût métier |
+|---|---|---|---|---|
+| 0,809 | 0,883 | 0,421 | 0,318 | 108 |
+
+Model card : [model-card/model-card.md](model-card/model-card.md) ; équité :
+[reports/fairness_baseline.txt](reports/fairness_baseline.txt) ; explicabilité SHAP :
+[reports/explanations_local.md](reports/explanations_local.md).
+
+## Extensions
+
+| Membre | Extension | Branche / PR |
+|---|---|---|
+| @Roua0000 | `batch-scoring` ★★ — scoring batch par Job Kubernetes ([batch/README.md](batch/README.md)) | `ext/batch-scoring` |
+| @majdoub02 | [À compléter] | dans son repo |
+
+## Équipe
+
+- Roua Khmakhem — [@Roua0000](https://github.com/Roua0000)
+- [À compléter : nom du binôme] — [@majdoub02](https://github.com/majdoub02)
+
+## Livrables
+
+- Rapport numérique : [docs/rapport.pdf](docs/rapport.pdf) (plan : [docs/rapport-technique.md](docs/rapport-technique.md))
+- Poster A1 : [docs/poster.pdf](docs/poster.pdf)
+- Journal de bord : [docs/journal.md](docs/journal.md)
+- Énoncés des labs et du mini-projet : [labs/](labs/README.md)

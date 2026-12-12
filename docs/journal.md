@@ -13,17 +13,10 @@ Mode d'emploi (à garder en tête du fichier) :
   quand vous aurez écrit la vôtre.
 -->
 
-**Binôme :** [À compléter : @pseudo-github-1 (Prénom Nom), @pseudo-github-2 (Prénom Nom)]
-**Repo :** [À compléter : https://github.com/VOTRE_USER/mlops-cours-2026]
-**Dataset :** [À compléter : german-credit (fil rouge) ou nom du dataset validé + lien de l'issue]
-**Extensions :** [À compléter à la S8 : @pseudo-1 → ext/<nom> · @pseudo-2 → ext/<nom>]
-
-## S0 — AAAA-MM-JJ — Exemple d'entrée (à supprimer)
-
-- **Pilote / copilote :** @alice / @bob
-- **Fait :** Lab 1 étapes 1 à 5 ; `dvc push` OK ; premier run MLflow dans l'expérience `scoring` (#3).
-- **Bloqué / appris :** `dvc push` refusé (identifiants absents de `.dvc/config.local`, corrigé).
-- **Prochaine étape :** Bob pilote le Lab 1 étapes 6-8 ; ouvrir l'ADR 0001 (métrique de promotion).
+**Binôme :** @Roua0000 (Roua Khmakhem), @majdoub02
+**Repo :** https://github.com/Roua0000/mlops-cours-2026 (option B ; repo du binôme : https://github.com/majdoub02/mlops-cours-2026)
+**Dataset :** german-credit (fil rouge)
+**Extensions :** @Roua0000 → ext/batch-scoring · @majdoub02 → [À compléter]
 
 <!-- Vos entrées commencent ici. Modèle :
 
@@ -35,3 +28,11 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Prochaine étape :**
 
 -->
+
+## S12 — 2026-12-12 — Remise à niveau du socle (Labs 0 à 8) et extension batch-scoring
+
+- **Pilote / copilote :** @Roua0000 (seule, option B)
+- **Fait :** reprise traçable des corrections officielles `upstream/solution/m0` à `m8` (PR #1 à #9, commits « Reprise traçable de la correction officielle ») ; labs rejoués sur mon cluster kind avec les scripts e2e ; `make check-m0` à `make check-m5` verts. Extension `ext/batch-scoring` : Job Kubernetes, tests, ADR-0002.
+- **Bloqué / appris :** SeaweedFS en CrashLoop (variable `S3_PORT` injectée par le Service : `enableServiceLinks: false`) ; webhook KServe qui refuse les `LLMInferenceServiceConfig` (filtrées en mode léger) ; `alpine/git` v2.52 sans `git daemon` (serveur Git de l'e2e du Lab 6) ; `kubectl wait application/…` ambigu avec le CRD Application de KFP (nom complet `applications.argoproj.io`).
+- **Prochaine étape :** checks des Labs 6 à 8 verts, déploiement Cloud Run (projet Google Cloud `tomatoleaf-495419`), rapport et poster, revue croisée des PR avec @majdoub02.
+
