@@ -50,9 +50,9 @@ wait_version() { # wait_version <ns> <tag> [route] : jusqu'à 10 min
   return 1
 }
 wait_app() { # wait_app <application> : Synced + Healthy
-  kubectl -n argocd wait "application/$1" --for=jsonpath='{.status.sync.status}'=Synced \
+  kubectl -n argocd wait "applications.argoproj.io/$1" --for=jsonpath='{.status.sync.status}'=Synced \
     --timeout=600s
-  kubectl -n argocd wait "application/$1" --for=jsonpath='{.status.health.status}'=Healthy \
+  kubectl -n argocd wait "applications.argoproj.io/$1" --for=jsonpath='{.status.health.status}'=Healthy \
     --timeout=600s
 }
 gitops() { uv run python -m pipelines.gitops "$@"; }
@@ -136,7 +136,7 @@ sed "s#https://github.com/VOTRE_USER/mlops-cours-2026.git#${IN_CLUSTER_REPO}#" \
   k8s/argocd-app.yaml | kubectl apply -f -
 wait_app scoring-staging
 wait_app scoring-prod
-kubectl get applications -n argocd
+kubectl get applications.argoproj.io -n argocd
 kubectl get isvc -A
 wait_version scoring-staging "$TAG"
 
