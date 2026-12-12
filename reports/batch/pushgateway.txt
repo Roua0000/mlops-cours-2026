@@ -1,0 +1,6 @@
+batch_scoring_duration_seconds{instance="",job="scoring-batch",model_version="13"} 2.277
+batch_scoring_last_success_timestamp_seconds{instance="",job="scoring-batch",model_version="13"} 1.797104206e+09
+batch_scoring_reject_ratio{instance="",job="scoring-batch",model_version="13"} 0.014778
+batch_scoring_rows{instance="",job="scoring-batch",model_version="13",status="rejected"} 3
+batch_scoring_rows{instance="",job="scoring-batch",model_version="13",status="scored"} 200
+batch_scoring_rows_per_second{instance="",job="scoring-batch",model_version="13"} 89.2

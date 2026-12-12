@@ -1,0 +1,25 @@
+{
+  "source_rows": 200,
+  "factor": 100,
+  "model_version": "13",
+  "runs": [
+    {
+      "chunksize": 1000,
+      "rows_in": 20000,
+      "duration_seconds": 6.37,
+      "rows_per_second": 3139.6
+    },
+    {
+      "chunksize": 10000,
+      "rows_in": 20000,
+      "duration_seconds": 9.488,
+      "rows_per_second": 2107.9
+    },
+    {
+      "chunksize": 50000,
+      "rows_in": 20000,
+      "duration_seconds": 3.625,
+      "rows_per_second": 5516.8
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+row_id,probability,prediction,decision,model_version,scored_at,request_id,duration,credit_amount,installment_commitment,residence_since,age,existing_credits,num_dependents,checking_status,credit_history,purpose,savings_status,employment,personal_status,other_parties,property_magnitude,other_payment_plans,housing,job,own_telephone,foreign_worker
+0,0.466755,1,bad,13,2026-12-12T00:00:00+00:00,31,18,1913,3,3,36,1,1,0<=X<200,existing paid,business,>=1000,<1,male mar/wid,none,real estate,bank,own,skilled,yes,yes
+1,0.244416,0,other,13,2026-12-12T00:00:00+00:00,129,12,1860,4,2,34,2,1,0<=X<200,critical/other existing credit,used car,<100,unemployed,male single,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+2,0.703397,1,bad,13,2026-12-12T00:00:00+00:00,290,24,1024,4,4,48,1,1,<0,delayed previously,radio/tv,<100,<1,male mar/wid,none,real estate,stores,own,skilled,none,yes
+3,0.599659,1,bad,13,2026-12-12T00:00:00+00:00,217,18,3104,3,1,31,1,1,<0,no credits/all paid,business,<100,4<=X<7,male single,none,life insurance,bank,own,skilled,yes,yes
+4,0.279097,0,other,13,2026-12-12T00:00:00+00:00,967,27,2520,4,2,23,2,1,0<=X<200,critical/other existing credit,radio/tv,500<=X<1000,1<=X<4,male single,none,life insurance,none,own,unskilled resident,none,yes
+5,0.282491,0,other,13,2026-12-12T00:00:00+00:00,347,13,882,4,4,23,2,1,0<=X<200,critical/other existing credit,radio/tv,<100,<1,male single,guarantor,real estate,none,own,skilled,none,yes
+6,0.357522,1,bad,13,2026-12-12T00:00:00+00:00,538,18,3612,3,4,37,1,1,0<=X<200,critical/other existing credit,furniture/equipment,<100,>=7,female div/dep/mar,none,life insurance,none,own,skilled,yes,yes
+7,0.285173,0,other,13,2026-12-12T00:00:00+00:00,48,6,1352,1,2,23,1,1,<0,existing paid,used car,500<=X<1000,unemployed,female div/dep/mar,none,life insurance,none,rent,unemp/unskilled non res,yes,yes
+8,0.545324,1,bad,13,2026-12-12T00:00:00+00:00,113,18,6260,3,3,28,1,1,0<=X<200,existing paid,new car,<100,4<=X<7,male single,none,real estate,none,rent,unskilled resident,none,yes
+9,0.370835,1,bad,13,2026-12-12T00:00:00+00:00,876,11,1322,4,4,40,2,1,0<=X<200,critical/other existing credit,new car,>=1000,1<=X<4,female div/dep/mar,none,car,none,own,skilled,none,yes
+10,0.198346,0,other,13,2026-12-12T00:00:00+00:00,47,36,2299,4,4,39,1,1,no checking,existing paid,radio/tv,500<=X<1000,>=7,male single,none,car,none,own,skilled,none,yes
+11,0.530628,1,bad,13,2026-12-12T00:00:00+00:00,669,12,4843,3,4,43,2,1,<0,critical/other existing credit,new car,<100,>=7,male single,co applicant,life insurance,none,rent,skilled,yes,yes
+12,0.061516,0,other,13,2026-12-12T00:00:00+00:00,235,4,1544,2,1,42,3,2,no checking,critical/other existing credit,radio/tv,<100,4<=X<7,male single,none,real estate,none,own,unskilled resident,none,yes
+13,0.485585,1,bad,13,2026-12-12T00:00:00+00:00,725,27,2570,3,3,21,1,1,no checking,existing paid,new car,<100,1<=X<4,female div/dep/mar,none,real estate,none,rent,skilled,none,yes
+14,0.628499,1,bad,13,2026-12-12T00:00:00+00:00,762,18,2124,4,4,24,2,1,<0,critical/other existing credit,furniture/equipment,<100,1<=X<4,female div/dep/mar,none,real estate,none,rent,skilled,none,yes
+15,0.066841,0,other,13,2026-12-12T00:00:00+00:00,431,5,3448,1,4,74,1,1,no checking,existing paid,business,<100,4<=X<7,male single,none,real estate,none,own,unskilled resident,none,yes
+16,0.303132,0,other,13,2026-12-12T00:00:00+00:00,188,16,1175,2,3,68,3,1,0<=X<200,critical/other existing credit,new car,<100,unemployed,male single,none,car,none,for free,unemp/unskilled non res,yes,yes
+17,0.157707,0,other,13,2026-12-12T00:00:00+00:00,260,11,1154,4,4,57,3,1,no checking,critical/other existing credit,radio/tv,100<=X<500,unemployed,female div/dep/mar,none,real estate,none,own,unskilled resident,none,yes
+18,0.141323,0,other,13,2026-12-12T00:00:00+00:00,572,30,5954,3,2,38,1,1,no checking,critical/other existing credit,radio/tv,<100,4<=X<7,male single,co applicant,car,none,own,skilled,none,yes
+19,0.123257,0,other,13,2026-12-12T00:00:00+00:00,682,12,2279,4,4,37,1,1,no checking,existing paid,radio/tv,no known savings,1<=X<4,male single,none,no known property,none,for free,skilled,yes,yes
+20,0.268768,0,other,13,2026-12-12T00:00:00+00:00,515,24,2255,4,1,54,1,1,no checking,existing paid,new car,no known savings,<1,male single,none,life insurance,none,own,skilled,none,yes
+21,0.315063,0,other,13,2026-12-12T00:00:00+00:00,878,36,3595,4,2,28,1,1,no checking,existing paid,radio/tv,<100,>=7,male single,none,car,none,own,skilled,none,yes
+22,0.214008,0,other,13,2026-12-12T00:00:00+00:00,413,12,2292,4,2,42,2,1,no checking,critical/other existing credit,business,<100,unemployed,male single,none,car,stores,own,high qualif/self emp/mgmt,yes,yes
+23,0.778153,1,bad,13,2026-12-12T00:00:00+00:00,571,24,3234,4,4,23,1,1,<0,existing paid,furniture/equipment,<100,<1,female div/dep/mar,none,real estate,none,rent,unskilled resident,yes,yes
+24,0.437874,1,bad,13,2026-12-12T00:00:00+00:00,802,18,1795,3,4,48,2,1,0<=X<200,critical/other existing credit,radio/tv,<100,>=7,female div/dep/mar,guarantor,real estate,bank,rent,unskilled resident,yes,yes
+25,0.515084,1,bad,13,2026-12-12T00:00:00+00:00,780,18,3872,2,4,67,1,1,0<=X<200,existing paid,repairs,<100,unemployed,female div/dep/mar,none,car,none,own,skilled,yes,yes
+26,0.031587,0,other,13,2026-12-12T00:00:00+00:00,160,6,1898,1,2,34,2,2,no checking,critical/other existing credit,radio/tv,no known savings,1<=X<4,male single,none,real estate,none,own,unskilled resident,none,yes
+27,0.564195,1,bad,13,2026-12-12T00:00:00+00:00,563,6,683,2,1,29,1,1,>=200,delayed previously,radio/tv,<100,<1,female div/dep/mar,none,life insurance,bank,own,skilled,none,yes
+28,0.303709,0,other,13,2026-12-12T00:00:00+00:00,684,24,5103,3,3,47,3,1,no checking,critical/other existing credit,radio/tv,<100,<1,male mar/wid,none,no known property,none,for free,skilled,yes,yes
+29,0.134766,0,other,13,2026-12-12T00:00:00+00:00,86,12,1412,4,2,29,2,1,no checking,critical/other existing credit,business,<100,1<=X<4,female div/dep/mar,guarantor,real estate,none,own,high qualif/self emp/mgmt,yes,yes
+30,0.187514,0,other,13,2026-12-12T00:00:00+00:00,552,6,1750,2,4,45,1,2,no checking,all paid,radio/tv,500<=X<1000,>=7,male single,none,life insurance,bank,own,unskilled resident,none,yes
+31,0.442859,1,bad,13,2026-12-12T00:00:00+00:00,330,6,1068,4,4,28,1,2,0<=X<200,existing paid,radio/tv,<100,>=7,male single,none,car,none,own,skilled,none,yes
+32,0.252288,0,other,13,2026-12-12T00:00:00+00:00,123,12,1768,3,2,24,1,1,no checking,existing paid,furniture/equipment,<100,1<=X<4,male single,none,real estate,none,rent,unskilled resident,none,yes
+33,0.635959,1,bad,13,2026-12-12T00:00:00+00:00,888,48,15672,2,2,23,1,1,0<=X<200,existing paid,business,<100,1<=X<4,male single,none,car,none,own,skilled,yes,yes
+34,0.143517,0,other,13,2026-12-12T00:00:00+00:00,672,36,5742,2,2,31,2,1,no checking,existing paid,business,100<=X<500,4<=X<7,male single,none,car,none,own,skilled,yes,yes
+35,0.713068,1,bad,13,2026-12-12T00:00:00+00:00,679,24,2384,4,4,64,1,1,<0,existing paid,radio/tv,<100,>=7,male single,none,real estate,bank,rent,unskilled resident,none,yes
+36,0.640124,1,bad,13,2026-12-12T00:00:00+00:00,339,24,4169,4,4,28,1,1,<0,existing paid,furniture/equipment,<100,1<=X<4,male single,none,life insurance,none,own,skilled,none,yes
+37,0.863473,1,bad,13,2026-12-12T00:00:00+00:00,12,48,4308,3,4,24,1,1,<0,existing paid,business,<100,<1,female div/dep/mar,none,life insurance,none,rent,skilled,none,yes
+38,0.325514,1,bad,13,2026-12-12T00:00:00+00:00,22,6,2647,2,3,44,1,2,<0,existing paid,radio/tv,500<=X<1000,1<=X<4,male single,none,real estate,none,rent,skilled,none,yes
+39,0.853709,1,bad,13,2026-12-12T00:00:00+00:00,819,36,15857,2,3,43,1,1,<0,existing paid,other,<100,unemployed,male div/sep,co applicant,car,none,own,high qualif/self emp/mgmt,none,yes
+40,0.659034,1,bad,13,2026-12-12T00:00:00+00:00,859,15,3959,3,2,29,1,1,<0,existing paid,new car,<100,1<=X<4,female div/dep/mar,none,life insurance,none,own,skilled,yes,yes
+41,0.47023,1,bad,13,2026-12-12T00:00:00+00:00,274,48,3060,4,4,28,2,1,0<=X<200,existing paid,radio/tv,<100,4<=X<7,male single,none,real estate,none,own,skilled,none,yes
+42,0.250211,0,other,13,2026-12-12T00:00:00+00:00,318,24,4351,1,4,48,1,1,0<=X<200,existing paid,furniture/equipment,no known savings,1<=X<4,female div/dep/mar,none,life insurance,none,own,unskilled resident,yes,yes
+43,0.369796,1,bad,13,2026-12-12T00:00:00+00:00,374,60,13756,2,4,63,1,1,no checking,critical/other existing credit,new car,no known savings,>=7,male single,none,no known property,bank,for free,high qualif/self emp/mgmt,yes,yes
+44,0.136155,0,other,13,2026-12-12T00:00:00+00:00,730,24,1275,2,4,36,2,1,>=200,critical/other existing credit,business,>=1000,1<=X<4,male div/sep,none,real estate,none,own,skilled,yes,yes
+45,0.073235,0,other,13,2026-12-12T00:00:00+00:00,934,12,522,4,4,42,2,2,no checking,critical/other existing credit,radio/tv,500<=X<1000,>=7,male single,none,life insurance,none,own,skilled,yes,yes
+46,0.829286,1,bad,13,2026-12-12T00:00:00+00:00,832,18,1216,4,3,23,1,1,<0,existing paid,new car,<100,<1,female div/dep/mar,none,car,none,rent,skilled,yes,yes
+47,0.790402,1,bad,13,2026-12-12T00:00:00+00:00,740,30,4280,4,4,26,2,1,0<=X<200,no credits/all paid,business,100<=X<500,1<=X<4,female div/dep/mar,none,car,none,rent,unskilled resident,none,yes
+48,0.303311,0,other,13,2026-12-12T00:00:00+00:00,278,12,1262,2,4,49,1,1,<0,existing paid,furniture/equipment,no known savings,>=7,male div/sep,none,life insurance,none,own,unskilled resident,yes,yes
+49,0.156891,0,other,13,2026-12-12T00:00:00+00:00,436,12,1484,2,1,25,1,1,0<=X<200,existing paid,radio/tv,no known savings,1<=X<4,male mar/wid,none,real estate,none,own,skilled,yes,yes
+50,0.161404,0,other,13,2026-12-12T00:00:00+00:00,7,24,2835,3,4,53,1,1,no checking,existing paid,furniture/equipment,500<=X<1000,>=7,male single,none,life insurance,none,own,skilled,none,yes
+51,0.160725,0,other,13,2026-12-12T00:00:00+00:00,277,18,2404,2,2,26,2,1,no checking,critical/other existing credit,radio/tv,<100,1<=X<4,female div/dep/mar,none,car,none,own,skilled,none,yes
+52,0.332059,1,bad,13,2026-12-12T00:00:00+00:00,331,24,6615,2,4,75,2,1,<0,critical/other existing credit,used car,<100,unemployed,male single,none,no known property,none,for free,high qualif/self emp/mgmt,yes,yes
+53,0.575801,1,bad,13,2026-12-12T00:00:00+00:00,2,48,5951,2,2,22,1,1,0<=X<200,existing paid,radio/tv,<100,1<=X<4,female div/dep/mar,none,real estate,none,own,skilled,none,yes
+54,0.741312,1,bad,13,2026-12-12T00:00:00+00:00,167,18,1131,4,2,33,1,1,<0,existing paid,furniture/equipment,<100,unemployed,female div/dep/mar,none,car,none,own,skilled,none,yes
+55,0.173511,0,other,13,2026-12-12T00:00:00+00:00,797,18,7511,1,4,51,1,2,<0,existing paid,used car,no known savings,>=7,male single,none,life insurance,none,for free,skilled,yes,yes
+56,0.125667,0,other,13,2026-12-12T00:00:00+00:00,474,6,1238,4,4,36,1,2,no checking,existing paid,retraining,no known savings,unemployed,male single,none,life insurance,none,own,high qualif/self emp/mgmt,yes,yes
+57,0.148908,0,other,13,2026-12-12T00:00:00+00:00,139,15,2728,4,2,35,3,1,0<=X<200,critical/other existing credit,radio/tv,no known savings,4<=X<7,male single,guarantor,real estate,bank,own,skilled,yes,yes
+58,0.686464,1,bad,13,2026-12-12T00:00:00+00:00,200,18,4297,4,3,40,1,1,0<=X<200,delayed previously,furniture/equipment,<100,>=7,male div/sep,none,no known property,none,own,high qualif/self emp/mgmt,yes,yes
+59,0.624438,1,bad,13,2026-12-12T00:00:00+00:00,841,36,5179,4,2,29,1,1,<0,existing paid,furniture/equipment,<100,4<=X<7,male single,none,life insurance,none,own,skilled,none,yes
+60,0.356233,1,bad,13,2026-12-12T00:00:00+00:00,937,9,745,3,2,28,1,1,>=200,existing paid,radio/tv,<100,1<=X<4,female div/dep/mar,none,real estate,none,own,unskilled resident,none,yes
+61,0.756219,1,bad,13,2026-12-12T00:00:00+00:00,854,18,1442,4,4,32,2,2,<0,all paid,new car,<100,4<=X<7,male single,none,no known property,none,for free,unskilled resident,none,yes
+62,0.293353,0,other,13,2026-12-12T00:00:00+00:00,44,30,6187,1,4,24,2,1,<0,critical/other existing credit,used car,100<=X<500,4<=X<7,male mar/wid,none,car,none,rent,skilled,none,yes
+63,0.678449,1,bad,13,2026-12-12T00:00:00+00:00,432,24,11328,2,3,29,2,1,0<=X<200,existing paid,other,<100,1<=X<4,male single,co applicant,car,bank,own,high qualif/self emp/mgmt,yes,yes
+64,0.217795,0,other,13,2026-12-12T00:00:00+00:00,648,12,1386,2,2,26,1,1,no checking,existing paid,new car,500<=X<1000,1<=X<4,female div/dep/mar,none,life insurance,none,own,skilled,none,yes
+65,0.542638,1,bad,13,2026-12-12T00:00:00+00:00,384,12,1330,4,1,26,1,1,>=200,existing paid,new car,<100,<1,male single,none,real estate,none,own,skilled,none,yes
+66,0.067828,0,other,13,2026-12-12T00:00:00+00:00,804,12,976,4,4,35,2,1,no checking,critical/other existing credit,radio/tv,no known savings,>=7,male single,none,car,none,own,skilled,none,yes
+67,0.082069,0,other,13,2026-12-12T00:00:00+00:00,818,6,1554,1,2,24,2,1,no checking,critical/other existing credit,radio/tv,<100,4<=X<7,female div/dep/mar,none,car,none,rent,skilled,yes,yes
+68,0.762811,1,bad,13,2026-12-12T00:00:00+00:00,916,48,18424,1,2,32,1,1,0<=X<200,no credits/all paid,other,<100,1<=X<4,female div/dep/mar,none,life insurance,bank,own,high qualif/self emp/mgmt,yes,no
+69,0.766427,1,bad,13,2026-12-12T00:00:00+00:00,142,36,4795,4,1,30,1,1,0<=X<200,existing paid,radio/tv,<100,<1,female div/dep/mar,none,no known property,none,own,high qualif/self emp/mgmt,yes,yes
+70,0.324651,1,bad,13,2026-12-12T00:00:00+00:00,237,6,14555,1,2,23,1,1,0<=X<200,existing paid,new car,no known savings,unemployed,male single,none,life insurance,none,own,unemp/unskilled non res,yes,yes
+71,0.780678,1,bad,13,2026-12-12T00:00:00+00:00,945,15,1845,4,1,46,1,1,<0,existing paid,furniture/equipment,<100,<1,female div/dep/mar,guarantor,life insurance,none,rent,skilled,none,yes
+72,0.242858,0,other,13,2026-12-12T00:00:00+00:00,434,24,2058,4,2,33,2,1,no checking,critical/other existing credit,repairs,<100,1<=X<4,male div/sep,none,real estate,none,own,skilled,yes,yes
+73,0.2887,0,other,13,2026-12-12T00:00:00+00:00,464,12,754,4,4,38,2,1,0<=X<200,existing paid,retraining,no known savings,>=7,male single,none,life insurance,none,own,skilled,none,yes
+74,0.562212,1,bad,13,2026-12-12T00:00:00+00:00,932,9,1670,4,2,22,1,1,0<=X<200,existing paid,radio/tv,<100,<1,female div/dep/mar,none,car,none,own,skilled,yes,yes
+75,0.070272,0,other,13,2026-12-12T00:00:00+00:00,507,15,2360,2,2,36,1,1,>=200,critical/other existing credit,used car,500<=X<1000,1<=X<4,male single,none,car,none,own,skilled,yes,yes
+76,0.381351,1,bad,13,2026-12-12T00:00:00+00:00,800,9,1549,4,2,35,1,1,0<=X<200,existing paid,new car,no known savings,<1,male single,none,real estate,none,own,unemp/unskilled non res,none,yes
+77,0.161471,0,other,13,2026-12-12T00:00:00+00:00,229,9,1478,4,2,22,1,1,no checking,existing paid,radio/tv,<100,4<=X<7,male single,none,car,none,own,skilled,none,yes
+78,0.733775,1,bad,13,2026-12-12T00:00:00+00:00,236,24,1823,4,2,30,1,2,<0,existing paid,radio/tv,<100,unemployed,male single,none,car,stores,own,high qualif/self emp/mgmt,none,yes
+79,0.257609,0,other,13,2026-12-12T00:00:00+00:00,609,18,2051,4,1,33,1,1,no checking,existing paid,radio/tv,<100,<1,male single,none,real estate,none,own,skilled,none,yes
+80,0.802315,1,bad,13,2026-12-12T00:00:00+00:00,529,36,2302,4,4,31,1,1,<0,existing paid,radio/tv,<100,1<=X<4,male div/sep,none,car,none,rent,skilled,none,yes
+81,0.398308,1,bad,13,2026-12-12T00:00:00+00:00,683,15,1478,4,3,33,2,1,no checking,delayed previously,radio/tv,<100,1<=X<4,male mar/wid,none,real estate,bank,own,skilled,none,yes
+82,0.538799,1,bad,13,2026-12-12T00:00:00+00:00,654,36,8086,2,4,42,4,1,0<=X<200,delayed previously,new car,100<=X<500,>=7,male single,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+83,0.23511,0,other,13,2026-12-12T00:00:00+00:00,533,12,1503,4,4,41,1,1,no checking,delayed previously,used car,<100,1<=X<4,male mar/wid,none,real estate,none,rent,skilled,none,yes
+84,0.253448,0,other,13,2026-12-12T00:00:00+00:00,172,12,763,4,1,26,1,1,no checking,existing paid,furniture/equipment,<100,1<=X<4,female div/dep/mar,none,real estate,none,own,skilled,yes,yes
+85,0.476745,1,bad,13,2026-12-12T00:00:00+00:00,666,24,6314,4,2,27,2,1,no checking,critical/other existing credit,other,<100,unemployed,male single,co applicant,no known property,bank,own,high qualif/self emp/mgmt,yes,yes
+86,0.505662,1,bad,13,2026-12-12T00:00:00+00:00,525,18,1113,4,4,26,1,2,0<=X<200,existing paid,radio/tv,<100,1<=X<4,female div/dep/mar,guarantor,real estate,none,own,unskilled resident,none,yes
+87,0.217173,0,other,13,2026-12-12T00:00:00+00:00,380,6,362,4,4,52,2,1,no checking,critical/other existing credit,new car,100<=X<500,1<=X<4,female div/dep/mar,none,car,none,own,unskilled resident,none,yes
+88,0.736121,1,bad,13,2026-12-12T00:00:00+00:00,549,12,626,4,4,24,1,1,<0,all paid,radio/tv,<100,1<=X<4,female div/dep/mar,none,real estate,bank,own,unskilled resident,none,yes
+89,0.373735,1,bad,13,2026-12-12T00:00:00+00:00,542,24,2032,4,4,60,2,1,no checking,delayed previously,new car,<100,>=7,male single,none,no known property,none,for free,skilled,yes,yes
+90,0.848729,1,bad,13,2026-12-12T00:00:00+00:00,939,60,6288,4,4,42,1,1,0<=X<200,existing paid,education,<100,1<=X<4,male single,none,no known property,none,for free,skilled,none,yes
+91,0.606298,1,bad,13,2026-12-12T00:00:00+00:00,338,15,1275,4,2,24,1,1,<0,existing paid,domestic appliance,no known savings,1<=X<4,female div/dep/mar,none,car,none,rent,skilled,none,yes
+92,0.542878,1,bad,13,2026-12-12T00:00:00+00:00,664,6,1050,4,1,35,2,1,0<=X<200,delayed previously,furniture/equipment,<100,unemployed,male single,none,life insurance,stores,own,high qualif/self emp/mgmt,yes,yes
+93,0.40418,1,bad,13,2026-12-12T00:00:00+00:00,855,36,10875,2,2,45,2,2,no checking,delayed previously,new car,<100,>=7,male single,none,car,none,own,skilled,yes,yes
+94,0.46881,1,bad,13,2026-12-12T00:00:00+00:00,309,8,1237,3,4,24,1,1,0<=X<200,existing paid,furniture/equipment,<100,1<=X<4,female div/dep/mar,none,real estate,none,own,skilled,none,yes
+95,0.259455,0,other,13,2026-12-12T00:00:00+00:00,663,21,2241,4,2,50,2,1,no checking,existing paid,furniture/equipment,<100,>=7,male single,none,real estate,none,own,skilled,none,yes
+96,0.824155,1,bad,13,2026-12-12T00:00:00+00:00,833,45,11816,2,4,29,2,1,<0,no credits/all paid,business,<100,>=7,male single,none,car,none,rent,skilled,none,yes
+97,0.553232,1,bad,13,2026-12-12T00:00:00+00:00,193,27,3915,4,2,36,1,2,0<=X<200,existing paid,business,<100,1<=X<4,male single,none,car,none,own,skilled,yes,yes
+98,0.472788,1,bad,13,2026-12-12T00:00:00+00:00,805,12,7472,1,2,24,1,1,0<=X<200,existing paid,new car,no known savings,unemployed,female div/dep/mar,none,real estate,none,rent,unemp/unskilled non res,none,yes
+99,0.322332,1,bad,13,2026-12-12T00:00:00+00:00,283,18,1445,4,4,49,1,1,>=200,all paid,radio/tv,no known savings,4<=X<7,male single,none,car,bank,own,unskilled resident,none,yes
+100,0.073597,0,other,13,2026-12-12T00:00:00+00:00,116,48,3578,4,1,47,1,1,no checking,critical/other existing credit,radio/tv,no known savings,>=7,male single,none,real estate,none,own,skilled,yes,yes
+101,0.208297,0,other,13,2026-12-12T00:00:00+00:00,373,10,2146,1,3,23,2,1,no checking,critical/other existing credit,furniture/equipment,<100,<1,female div/dep/mar,none,real estate,none,rent,skilled,none,yes
+102,0.102259,0,other,13,2026-12-12T00:00:00+00:00,857,10,894,4,3,40,1,1,no checking,existing paid,retraining,no known savings,4<=X<7,female div/dep/mar,none,life insurance,none,own,skilled,yes,yes
+103,0.461267,1,bad,13,2026-12-12T00:00:00+00:00,845,18,3422,4,4,47,3,2,no checking,existing paid,furniture/equipment,<100,>=7,male single,none,life insurance,bank,own,skilled,yes,yes
+104,0.043081,0,other,13,2026-12-12T00:00:00+00:00,716,30,7596,1,4,63,2,1,no checking,critical/other existing credit,used car,no known savings,>=7,male single,none,car,none,own,skilled,none,yes
+105,0.487454,1,bad,13,2026-12-12T00:00:00+00:00,84,24,1755,4,4,58,1,1,<0,existing paid,other,<100,>=7,female div/dep/mar,guarantor,real estate,none,own,unskilled resident,yes,yes
+106,0.162256,0,other,13,2026-12-12T00:00:00+00:00,846,21,3976,2,3,35,1,1,0<=X<200,existing paid,furniture/equipment,no known savings,4<=X<7,male single,none,car,none,own,skilled,yes,yes
+107,0.297719,0,other,13,2026-12-12T00:00:00+00:00,710,9,2118,2,2,37,1,2,0<=X<200,existing paid,radio/tv,<100,1<=X<4,male single,none,real estate,none,own,unskilled resident,none,yes
+108,0.241669,0,other,13,2026-12-12T00:00:00+00:00,39,10,1225,2,2,37,1,1,>=200,existing paid,domestic appliance,<100,1<=X<4,male single,none,car,none,own,skilled,yes,yes
+109,0.211924,0,other,13,2026-12-12T00:00:00+00:00,599,18,2775,2,2,31,2,1,no checking,critical/other existing credit,new car,<100,4<=X<7,male single,none,life insurance,bank,own,skilled,none,yes
+110,0.435243,1,bad,13,2026-12-12T00:00:00+00:00,305,48,10127,2,2,44,1,1,no checking,critical/other existing credit,new car,500<=X<1000,1<=X<4,male single,none,no known property,bank,for free,skilled,none,yes
+111,0.104398,0,other,13,2026-12-12T00:00:00+00:00,191,24,4591,2,3,54,3,1,no checking,existing paid,business,>=1000,1<=X<4,male single,none,life insurance,none,own,high qualif/self emp/mgmt,yes,yes
+112,0.676345,1,bad,13,2026-12-12T00:00:00+00:00,659,30,4221,2,1,28,2,1,0<=X<200,no credits/all paid,business,<100,1<=X<4,female div/dep/mar,none,car,none,own,skilled,none,yes
+113,0.224539,0,other,13,2026-12-12T00:00:00+00:00,220,10,1364,2,4,64,1,1,no checking,existing paid,new car,<100,1<=X<4,female div/dep/mar,none,car,none,own,skilled,yes,yes
+114,0.246703,0,other,13,2026-12-12T00:00:00+00:00,718,18,1505,4,2,32,1,1,no checking,existing paid,radio/tv,<100,1<=X<4,male single,none,no known property,none,for free,high qualif/self emp/mgmt,yes,yes
+115,0.534621,1,bad,13,2026-12-12T00:00:00+00:00,90,12,1108,4,3,28,2,1,<0,no credits/all paid,repairs,<100,4<=X<7,male single,none,real estate,none,own,skilled,none,yes
+116,0.545399,1,bad,13,2026-12-12T00:00:00+00:00,195,45,3031,4,4,21,1,1,0<=X<200,existing paid,radio/tv,100<=X<500,1<=X<4,male single,guarantor,life insurance,none,rent,skilled,none,yes
+117,0.541208,1,bad,13,2026-12-12T00:00:00+00:00,134,18,1984,4,4,47,2,1,no checking,existing paid,furniture/equipment,<100,1<=X<4,male single,none,no known property,bank,for free,skilled,none,yes
+118,0.397315,1,bad,13,2026-12-12T00:00:00+00:00,456,24,2679,4,1,29,1,1,no checking,existing paid,used car,<100,<1,female div/dep/mar,none,no known property,none,own,high qualif/self emp/mgmt,yes,yes
+119,0.321254,1,bad,13,2026-12-12T00:00:00+00:00,665,6,1047,2,4,50,1,1,>=200,critical/other existing credit,education,<100,1<=X<4,female div/dep/mar,none,life insurance,none,own,unskilled resident,none,yes
+120,0.651057,1,bad,13,2026-12-12T00:00:00+00:00,794,24,2892,3,4,51,1,1,>=200,existing paid,furniture/equipment,<100,>=7,male div/sep,none,no known property,none,for free,skilled,none,yes
+121,0.58258,1,bad,13,2026-12-12T00:00:00+00:00,130,12,3499,3,2,29,2,1,<0,critical/other existing credit,new car,<100,1<=X<4,female div/dep/mar,co applicant,real estate,none,own,skilled,none,yes
+122,0.534206,1,bad,13,2026-12-12T00:00:00+00:00,143,27,3416,3,2,27,1,1,<0,existing paid,radio/tv,<100,1<=X<4,male single,none,car,none,own,high qualif/self emp/mgmt,none,yes
+123,0.223872,0,other,13,2026-12-12T00:00:00+00:00,658,48,10222,4,3,37,1,1,no checking,existing paid,radio/tv,no known savings,4<=X<7,male single,none,car,stores,own,skilled,yes,yes
+124,0.563858,1,bad,13,2026-12-12T00:00:00+00:00,478,24,5152,4,2,25,1,1,>=200,existing paid,radio/tv,<100,4<=X<7,male single,none,car,bank,own,skilled,none,yes
+125,0.317371,0,other,13,2026-12-12T00:00:00+00:00,807,6,590,3,3,26,1,1,0<=X<200,existing paid,radio/tv,<100,<1,male mar/wid,none,real estate,none,own,unskilled resident,none,no
+126,0.162597,0,other,13,2026-12-12T00:00:00+00:00,699,18,1800,4,2,24,2,1,no checking,critical/other existing credit,radio/tv,<100,1<=X<4,male single,none,car,none,own,skilled,none,yes
+127,0.225652,0,other,13,2026-12-12T00:00:00+00:00,621,21,3652,2,3,27,2,1,0<=X<200,critical/other existing credit,business,<100,4<=X<7,male single,none,life insurance,none,own,skilled,none,yes
+128,0.533649,1,bad,13,2026-12-12T00:00:00+00:00,348,24,3758,1,4,23,1,1,0<=X<200,existing paid,radio/tv,500<=X<1000,unemployed,female div/dep/mar,none,no known property,none,rent,unemp/unskilled non res,none,yes
+129,0.767147,1,bad,13,2026-12-12T00:00:00+00:00,258,12,2149,4,1,29,1,1,<0,all paid,radio/tv,<100,1<=X<4,male div/sep,none,no known property,none,for free,skilled,none,yes
+130,0.385195,1,bad,13,2026-12-12T00:00:00+00:00,71,36,8133,1,2,30,1,1,no checking,existing paid,used car,<100,1<=X<4,female div/dep/mar,none,life insurance,bank,own,skilled,none,yes
+131,0.448873,1,bad,13,2026-12-12T00:00:00+00:00,405,18,2899,4,4,43,1,2,0<=X<200,delayed previously,new car,no known savings,>=7,male single,none,car,none,own,skilled,none,yes
+132,0.648752,1,bad,13,2026-12-12T00:00:00+00:00,396,39,11760,2,3,32,1,1,0<=X<200,delayed previously,education,100<=X<500,4<=X<7,male single,none,no known property,none,rent,skilled,yes,yes
+133,0.749186,1,bad,13,2026-12-12T00:00:00+00:00,222,12,1200,4,4,23,1,1,<0,existing paid,education,no known savings,1<=X<4,female div/dep/mar,none,life insurance,bank,rent,skilled,yes,yes
+134,0.438324,1,bad,13,2026-12-12T00:00:00+00:00,595,24,1358,4,3,40,1,1,<0,all paid,other,no known savings,>=7,male single,none,car,stores,own,high qualif/self emp/mgmt,yes,yes
+135,0.673833,1,bad,13,2026-12-12T00:00:00+00:00,752,18,976,1,2,23,1,1,<0,existing paid,new car,<100,<1,female div/dep/mar,none,car,none,own,unskilled resident,none,yes
+136,0.306608,0,other,13,2026-12-12T00:00:00+00:00,795,24,3062,4,3,32,1,1,no checking,existing paid,furniture/equipment,500<=X<1000,>=7,male single,none,no known property,none,rent,skilled,yes,yes
+137,0.377754,1,bad,13,2026-12-12T00:00:00+00:00,801,24,1597,4,4,54,2,2,no checking,critical/other existing credit,education,<100,>=7,male single,none,no known property,none,for free,skilled,none,yes
+138,0.426045,1,bad,13,2026-12-12T00:00:00+00:00,803,20,4272,1,4,24,2,1,<0,critical/other existing credit,furniture/equipment,<100,>=7,female div/dep/mar,none,life insurance,none,own,skilled,none,yes
+139,0.522912,1,bad,13,2026-12-12T00:00:00+00:00,588,12,1289,4,1,21,1,1,<0,existing paid,furniture/equipment,<100,1<=X<4,male single,guarantor,life insurance,none,own,unskilled resident,none,yes
+140,0.578683,1,bad,13,2026-12-12T00:00:00+00:00,466,24,2924,3,4,63,1,2,<0,existing paid,used car,<100,1<=X<4,male single,guarantor,no known property,bank,own,skilled,yes,yes
+141,0.613394,1,bad,13,2026-12-12T00:00:00+00:00,954,36,10974,4,2,26,2,1,no checking,existing paid,furniture/equipment,<100,unemployed,female div/dep/mar,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+142,0.044488,0,other,13,2026-12-12T00:00:00+00:00,773,21,3275,1,4,36,1,1,no checking,critical/other existing credit,used car,<100,>=7,male single,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+143,0.603468,1,bad,13,2026-12-12T00:00:00+00:00,891,27,2442,4,4,43,4,2,<0,critical/other existing credit,business,<100,>=7,male single,none,car,stores,own,high qualif/self emp/mgmt,yes,yes
+144,0.483792,1,bad,13,2026-12-12T00:00:00+00:00,692,15,2631,3,2,25,1,1,0<=X<200,existing paid,repairs,100<=X<500,1<=X<4,female div/dep/mar,none,real estate,none,own,unskilled resident,none,yes
+145,0.486588,1,bad,13,2026-12-12T00:00:00+00:00,511,12,759,4,2,26,1,1,<0,existing paid,new car,<100,4<=X<7,male single,none,real estate,none,own,skilled,none,yes
+146,0.162904,0,other,13,2026-12-12T00:00:00+00:00,545,12,1255,4,4,61,2,1,no checking,critical/other existing credit,new car,<100,>=7,male single,none,real estate,none,own,unskilled resident,none,yes
+147,0.157748,0,other,13,2026-12-12T00:00:00+00:00,524,24,3488,3,4,23,1,1,no checking,existing paid,used car,100<=X<500,4<=X<7,female div/dep/mar,none,car,none,own,skilled,none,yes
+148,0.094788,0,other,13,2026-12-12T00:00:00+00:00,792,24,6313,3,4,41,1,2,no checking,existing paid,used car,no known savings,>=7,male single,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+149,0.475665,1,bad,13,2026-12-12T00:00:00+00:00,486,6,1209,4,4,47,1,1,0<=X<200,delayed previously,new car,<100,unemployed,male single,none,life insurance,none,own,high qualif/self emp/mgmt,yes,yes
+150,0.169348,0,other,13,2026-12-12T00:00:00+00:00,942,10,1546,3,2,31,1,2,no checking,existing paid,new car,<100,1<=X<4,male single,none,real estate,none,own,unskilled resident,none,no
+151,0.230943,0,other,13,2026-12-12T00:00:00+00:00,948,12,2859,4,4,38,1,1,no checking,existing paid,new car,no known savings,unemployed,male single,none,no known property,none,own,high qualif/self emp/mgmt,yes,yes
+152,0.65162,1,bad,13,2026-12-12T00:00:00+00:00,221,12,625,4,1,26,1,1,0<=X<200,existing paid,radio/tv,<100,<1,male mar/wid,guarantor,real estate,bank,own,unskilled resident,none,yes
+153,0.173786,0,other,13,2026-12-12T00:00:00+00:00,697,12,1103,4,3,29,2,1,0<=X<200,existing paid,radio/tv,<100,4<=X<7,male single,guarantor,real estate,none,own,skilled,none,no
+154,0.723456,1,bad,13,2026-12-12T00:00:00+00:00,747,15,2511,1,4,23,1,1,<0,existing paid,new car,<100,unemployed,female div/dep/mar,none,car,none,rent,skilled,none,yes
+155,0.420229,1,bad,13,2026-12-12T00:00:00+00:00,108,12,6078,2,2,32,1,1,0<=X<200,existing paid,new car,<100,4<=X<7,male single,none,car,none,own,skilled,none,yes
+156,0.588993,1,bad,13,2026-12-12T00:00:00+00:00,997,30,3857,4,4,40,1,1,<0,existing paid,used car,<100,1<=X<4,male div/sep,none,life insurance,none,own,high qualif/self emp/mgmt,yes,yes
+157,0.233365,0,other,13,2026-12-12T00:00:00+00:00,922,48,12749,4,1,37,1,1,no checking,delayed previously,radio/tv,500<=X<1000,4<=X<7,male single,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+158,0.476383,1,bad,13,2026-12-12T00:00:00+00:00,264,12,2748,2,4,57,3,1,no checking,critical/other existing credit,education,<100,>=7,female div/dep/mar,none,no known property,bank,for free,unskilled resident,none,yes
+159,0.530172,1,bad,13,2026-12-12T00:00:00+00:00,14,24,1199,4,4,60,2,1,<0,critical/other existing credit,new car,<100,>=7,male single,none,car,none,own,unskilled resident,none,yes
+160,0.740045,1,bad,13,2026-12-12T00:00:00+00:00,376,48,7685,2,4,37,1,1,<0,all paid,business,<100,4<=X<7,female div/dep/mar,guarantor,car,none,rent,skilled,none,yes
+161,0.208509,0,other,13,2026-12-12T00:00:00+00:00,975,30,2831,4,2,33,1,1,no checking,critical/other existing credit,radio/tv,<100,1<=X<4,female div/dep/mar,none,car,none,own,skilled,yes,yes
+162,0.654736,1,bad,13,2026-12-12T00:00:00+00:00,999,45,1845,4,4,23,1,1,<0,existing paid,radio/tv,<100,1<=X<4,male single,none,no known property,none,for free,skilled,yes,yes
+163,0.074243,0,other,13,2026-12-12T00:00:00+00:00,284,15,1520,4,4,63,1,1,no checking,critical/other existing credit,furniture/equipment,no known savings,>=7,male single,none,life insurance,none,own,skilled,none,yes
+164,0.227206,0,other,13,2026-12-12T00:00:00+00:00,135,60,10144,2,4,21,1,1,no checking,existing paid,radio/tv,100<=X<500,4<=X<7,female div/dep/mar,none,real estate,none,own,skilled,yes,yes
+165,0.219306,0,other,13,2026-12-12T00:00:00+00:00,79,54,9436,2,2,39,1,2,no checking,no credits/all paid,used car,no known savings,1<=X<4,male single,none,life insurance,none,own,unskilled resident,none,yes
+166,0.4553,1,bad,13,2026-12-12T00:00:00+00:00,337,13,2101,2,4,23,1,1,0<=X<200,existing paid,radio/tv,<100,<1,female div/dep/mar,guarantor,life insurance,none,own,unskilled resident,none,yes
+167,0.673369,1,bad,13,2026-12-12T00:00:00+00:00,354,12,6199,4,2,28,2,1,<0,no credits/all paid,radio/tv,<100,1<=X<4,male single,none,life insurance,none,rent,skilled,yes,yes
+168,0.599193,1,bad,13,2026-12-12T00:00:00+00:00,183,21,1647,4,2,40,2,2,<0,all paid,new car,no known savings,1<=X<4,male single,none,life insurance,none,own,unskilled resident,none,yes
+169,0.120172,0,other,13,2026-12-12T00:00:00+00:00,298,10,1287,4,2,45,1,1,no checking,existing paid,new car,no known savings,>=7,male single,co applicant,life insurance,none,own,unskilled resident,none,no
+170,0.450007,1,bad,13,2026-12-12T00:00:00+00:00,564,36,12389,1,4,37,1,1,0<=X<200,existing paid,new car,no known savings,1<=X<4,male single,none,no known property,none,for free,skilled,yes,yes
+171,0.220417,0,other,13,2026-12-12T00:00:00+00:00,535,24,3105,4,2,25,2,1,no checking,existing paid,radio/tv,no known savings,<1,male single,none,car,none,own,skilled,none,yes
+172,0.475611,1,bad,13,2026-12-12T00:00:00+00:00,168,11,1577,4,1,20,1,1,0<=X<200,existing paid,furniture/equipment,>=1000,<1,female div/dep/mar,none,real estate,none,own,skilled,none,yes
+173,0.100679,0,other,13,2026-12-12T00:00:00+00:00,3,12,2096,2,3,49,1,2,no checking,critical/other existing credit,education,<100,4<=X<7,male single,none,real estate,none,own,unskilled resident,none,yes
+174,0.261617,0,other,13,2026-12-12T00:00:00+00:00,29,7,2415,3,2,34,1,1,0<=X<200,existing paid,radio/tv,<100,1<=X<4,male single,guarantor,real estate,none,own,skilled,none,yes
+175,0.663596,1,bad,13,2026-12-12T00:00:00+00:00,994,36,3959,4,3,30,1,1,<0,existing paid,furniture/equipment,<100,unemployed,male single,none,life insurance,none,own,high qualif/self emp/mgmt,yes,yes
+176,0.071683,0,other,13,2026-12-12T00:00:00+00:00,861,24,5804,4,2,27,2,1,no checking,critical/other existing credit,used car,>=1000,1<=X<4,male single,none,real estate,none,own,skilled,none,yes
+177,0.23271,0,other,13,2026-12-12T00:00:00+00:00,179,12,1963,4,2,31,2,2,no checking,existing paid,radio/tv,<100,4<=X<7,male single,none,car,none,rent,high qualif/self emp/mgmt,yes,yes
+178,0.807926,1,bad,13,2026-12-12T00:00:00+00:00,789,48,6224,4,4,50,1,1,0<=X<200,delayed previously,education,<100,>=7,male single,none,no known property,none,for free,skilled,none,yes
+179,0.381089,1,bad,13,2026-12-12T00:00:00+00:00,294,42,4796,4,4,56,1,1,>=200,critical/other existing credit,used car,<100,>=7,male single,none,no known property,none,for free,skilled,none,yes
+180,0.154774,0,other,13,2026-12-12T00:00:00+00:00,297,12,4675,1,4,20,1,1,no checking,existing paid,used car,no known savings,<1,female div/dep/mar,none,car,none,rent,skilled,none,yes
+181,0.639243,1,bad,13,2026-12-12T00:00:00+00:00,262,24,1603,4,4,55,1,1,<0,existing paid,radio/tv,<100,>=7,female div/dep/mar,none,car,none,own,skilled,none,yes
+182,0.559756,1,bad,13,2026-12-12T00:00:00+00:00,700,15,1905,4,4,40,1,1,>=200,existing paid,education,<100,>=7,male single,none,car,none,rent,high qualif/self emp/mgmt,yes,yes
+183,0.880544,1,bad,13,2026-12-12T00:00:00+00:00,230,24,3149,4,1,22,1,1,<0,existing paid,furniture/equipment,<100,<1,male single,none,no known property,bank,for free,skilled,none,yes
+184,0.353745,1,bad,13,2026-12-12T00:00:00+00:00,993,18,1936,2,4,23,2,1,<0,existing paid,radio/tv,no known savings,4<=X<7,male mar/wid,none,car,none,rent,unskilled resident,none,yes
+185,0.733023,1,bad,13,2026-12-12T00:00:00+00:00,918,6,14896,1,4,68,1,1,<0,existing paid,new car,<100,>=7,male single,none,no known property,bank,own,high qualif/self emp/mgmt,yes,yes
+186,0.627274,1,bad,13,2026-12-12T00:00:00+00:00,678,72,5595,2,2,24,1,1,0<=X<200,existing paid,radio/tv,100<=X<500,1<=X<4,male mar/wid,none,car,none,own,skilled,none,yes
+187,0.148049,0,other,13,2026-12-12T00:00:00+00:00,726,6,250,2,2,41,2,1,no checking,critical/other existing credit,new car,>=1000,1<=X<4,female div/dep/mar,none,real estate,bank,own,unskilled resident,none,yes
+188,0.263284,0,other,13,2026-12-12T00:00:00+00:00,849,9,1364,3,4,59,1,1,<0,existing paid,radio/tv,<100,4<=X<7,male single,none,real estate,none,own,skilled,none,yes
+189,0.10049,0,other,13,2026-12-12T00:00:00+00:00,743,21,3160,4,3,41,1,1,no checking,existing paid,radio/tv,no known savings,>=7,male single,none,life insurance,none,own,skilled,yes,yes
+190,0.371094,1,bad,13,2026-12-12T00:00:00+00:00,65,24,3181,4,4,26,1,1,no checking,existing paid,radio/tv,<100,<1,female div/dep/mar,none,life insurance,none,own,skilled,yes,yes
+191,0.720424,1,bad,13,2026-12-12T00:00:00+00:00,356,24,1246,4,2,23,1,1,0<=X<200,existing paid,new car,<100,<1,male single,none,real estate,stores,own,unskilled resident,none,yes
+192,0.347975,1,bad,13,2026-12-12T00:00:00+00:00,23,10,2241,1,3,48,2,2,<0,critical/other existing credit,new car,<100,<1,male single,none,real estate,none,rent,unskilled resident,none,no
+193,0.471081,1,bad,13,2026-12-12T00:00:00+00:00,580,24,937,4,3,27,2,1,no checking,existing paid,retraining,<100,<1,male mar/wid,none,car,none,own,unskilled resident,none,yes
+194,0.127798,0,other,13,2026-12-12T00:00:00+00:00,97,12,2012,4,2,61,1,1,no checking,critical/other existing credit,education,no known savings,4<=X<7,female div/dep/mar,none,car,none,own,skilled,none,yes
+195,0.855686,1,bad,13,2026-12-12T00:00:00+00:00,523,48,7119,3,4,53,2,2,<0,no credits/all paid,furniture/equipment,<100,1<=X<4,male single,none,no known property,none,for free,skilled,none,yes
+196,0.330646,1,bad,13,2026-12-12T00:00:00+00:00,978,18,2427,4,2,42,2,1,0<=X<200,delayed previously,business,no known savings,>=7,male single,none,life insurance,none,own,skilled,none,yes
+197,0.177837,0,other,13,2026-12-12T00:00:00+00:00,53,12,1262,3,2,25,1,1,no checking,existing paid,radio/tv,<100,1<=X<4,male single,none,car,none,own,skilled,none,yes
+198,0.506663,1,bad,13,2026-12-12T00:00:00+00:00,543,30,6350,4,4,31,1,1,<0,existing paid,furniture/equipment,no known savings,>=7,male single,none,life insurance,none,own,skilled,none,yes
+199,0.15343,0,other,13,2026-12-12T00:00:00+00:00,424,21,1591,4,3,34,2,1,no checking,delayed previously,furniture/equipment,100<=X<500,4<=X<7,male single,none,real estate,none,own,high qualif/self emp/mgmt,none,yes

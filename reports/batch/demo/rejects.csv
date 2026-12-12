@@ -1,0 +1,4 @@
+row_id,reject_reason,request_id,duration,credit_amount,installment_commitment,residence_since,age,existing_credits,num_dependents,checking_status,credit_history,purpose,savings_status,employment,personal_status,other_parties,property_magnitude,other_payment_plans,housing,job,own_telephone,foreign_worker
+200,duration: valeur non numérique,31,abc,1913,3,3,36,1,1,0<=X<200,existing paid,business,>=1000,<1,male mar/wid,none,real estate,bank,own,skilled,yes,yes
+201,duration: < 0,129,-999999,1860,4,2,34,2,1,0<=X<200,critical/other existing credit,used car,<100,unemployed,male single,none,car,none,own,high qualif/self emp/mgmt,yes,yes
+202,checking_status: modalité inconnue,290,24,1024,4,4,48,1,1,INCONNU,delayed previously,radio/tv,<100,<1,male mar/wid,none,real estate,stores,own,skilled,none,yes
