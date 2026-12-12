@@ -42,8 +42,8 @@ spec:
             tcpSocket: {port: 9418}
             initialDelaySeconds: 5
           resources:
-            requests: {cpu: 10m, memory: 16Mi}
-            limits: {cpu: 500m, memory: 128Mi}
+            requests: {cpu: 10m, memory: 64Mi}
+            limits: {cpu: 500m, memory: 384Mi}  # apk + git daemon : 128 Mi faisait redémarrer le pod (dépôt emptyDir perdu)
           volumeMounts:
             - {name: repos, mountPath: /srv/git}
       volumes:
