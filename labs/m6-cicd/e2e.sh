@@ -196,7 +196,9 @@ done | sort | uniq -c
 step "9. Démo complète : dérive -> ré-entraînement -> prod, sans intervention"
 start_webhook 1
 START=$SECONDS
-uv run python -m pipelines.trigger_ct simulate --factor 2
+# ×2 ferait sortir duration (> 116) et age (> 131) des bornes du contrat GX : la gate de
+# validation refuserait le lot. 1,6 reste une dérive nette (détectée) et un lot valide.
+uv run python -m pipelines.trigger_ct simulate --factor 1.6
 uv run python -m pipelines.trigger_ct detect | tee /tmp/ct-detect.log
 RUN_ID=$(sed -n 's/.*"run_id": "\([^"]*\)".*/\1/p' /tmp/ct-detect.log | tail -1)
 wait_ct "$RUN_ID" released

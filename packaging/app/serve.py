@@ -1,5 +1,6 @@
 # Fichier : packaging/app/serve.py
 # Lab 6 : déploiement par git push (rejeu e2e)
+# Lab 6 : déploiement par git push (rejeu e2e)
 """API de scoring : sert le modèle ONNX exporté à l'étape 1.
 
 Le schéma d'entrée est construit à partir de dataset.yaml : aucune colonne n'est écrite
