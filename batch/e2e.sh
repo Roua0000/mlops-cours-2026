@@ -58,7 +58,12 @@ run_job() {  # $1 = préfixe de sortie S3 ; la ConfigMap porte les paramètres d
     --from-literal=SCORED_AT="${SCORED_AT}" \
     --dry-run=client -o yaml | kubectl apply -f -
   kubectl apply -f batch/job.yaml
-  kubectl -n "$NS" wait --for=condition=complete job/scoring-batch --timeout=600s
+  if ! kubectl -n "$NS" wait --for=condition=complete job/scoring-batch --timeout=600s; then
+    kubectl -n "$NS" describe job scoring-batch | tail -15
+    kubectl -n "$NS" get pods -o wide
+    kubectl -n "$NS" logs job/scoring-batch --tail=30 || true
+    return 1
+  fi
   kubectl -n "$NS" logs job/scoring-batch | tail -1
 }
 fetch() {  # $1 = préfixe S3, $2 = dossier local
