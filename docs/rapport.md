@@ -30,7 +30,7 @@ Trois chiffres : **ROC AUC 0,809** (gate de promotion : 0,70) au seuil de décis
 **0,318** fixé par la matrice de coûts (5:1), soit un rappel de 88 % sur les mauvais payeurs ;
 **P95 = 200 ms à 362 requêtes/s** (100 utilisateurs simultanés, 0 % d'erreur) ; boucle
 **dérive → ré-entraînement → mise en production sans intervention en 509 s**. Les
-vérifications automatiques du cours sont vertes sur mon cluster : {{CHECKS_RESUME}}.
+vérifications automatiques du cours sont vertes sur mon cluster : Labs 0 à 7 à 100 % (148/148 vérifications), Lab 8 à 22/29 (l'image distroless attend un accès au registre `dhi.io`).
 
 Mon extension, `ext/batch-scoring`, ajoute un **Job Kubernetes** qui score un fichier entier de
 demandes déposé sur S3, avec le même modèle, le même seuil et le même contrat de données que
@@ -273,6 +273,17 @@ analyse canary automatique sur les métriques Prometheus avant promotion.
 **Reproduire** : `git clone … && cd mlops-cours-2026 && cp .env.example .env && make up &&
 make pf && uv sync && uv run dvc repro && uv run dvc push`.
 
-**Vérifications** (`make check-m0` … `make check-m8` sur mon cluster) : {{CHECKS_TABLE}}
+**Vérifications** (`make check-m0` … `make check-m8` sur mon cluster) : 
+
+| Lab | Vérifications | Lab | Vérifications |
+|---|---|---|---|
+| 0 — Socle | 19/19 | 5 — Serving KServe | 14/14 |
+| 1 — Versioning | 18/18 | 6 — CI/CD/CT | 17/17 |
+| 2 — Pipelines | 19/19 | 7 — Monitoring | 15/15 |
+| 3 — Validation | 20/20 | 8 — Gouvernance | 22/29 |
+| 4 — Packaging | 16/16 | Extension batch | e2e réussi |
+
+Les 7 vérifications restantes du Lab 8 portent toutes sur l'image distroless, dont la base
+`dhi.io/python:3.12-debian13` exige un compte Docker (identifiants `DHI_USERNAME`/`DHI_TOKEN`).
 
 **ADR** : 0001 (seuil de décision), 0002 (scoring batch).
