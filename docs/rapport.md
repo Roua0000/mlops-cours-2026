@@ -11,7 +11,7 @@
 | Binôme | [@majdoub02](https://github.com/majdoub02) — extension : à compléter par @majdoub02 |
 | Organisation | Option B (deux repos coordonnés) |
 | Repo | <https://github.com/Roua0000/mlops-cours-2026> |
-| Projet en ligne | déploiement Google Cloud Run prévu (projet `tomatoleaf-495419`), URL à ajouter |
+| Projet en ligne | déploiement Google Cloud Run prévu (projet `mlops-scoring-credit`), URL à ajouter |
 | Commit du tag `final` | à renseigner au tag `final` |
 
 </div>
@@ -133,7 +133,7 @@ requête : c'est l'argument de l'extension batch.
 **Canary.** La v2 a été déployée à 10 % : 176 réponses en 2.0.0 et 24 en 2.1.60 sur
 200 appels (attendu : 20 ± 4,2), puis retour à 0 % et promotion à 100 % par commits Git.
 
-**Cloud.** Le déploiement public est prévu sur **Google Cloud Run** (crédit étudiant, projet `tomatoleaf-495419`, région `europe-west1`) à partir de l'image que publie la CI, `ghcr.io/roua0000/mlops-cours-2026/scoring-api:2.1.<run>` (package public, port 8000, modèle ONNX embarqué). Procédure : `gcloud run deploy scoring-api --image … --port 8000 --allow-unauthenticated --max-instances 2`, ou la console. Alerte de budget à créer à l'ouverture. L'URL HTTPS et son QR code seront ajoutés au README et au poster une fois le service en ligne.
+**Cloud.** Le déploiement public est prévu sur **Google Cloud Run** (crédit étudiant, projet `mlops-scoring-credit`, région `europe-west1`) à partir de l'image que publie la CI, `ghcr.io/roua0000/mlops-cours-2026/scoring-api:2.1.<run>` (package public, port 8000, modèle ONNX embarqué). Procédure : `gcloud run deploy scoring-api --image … --port 8000 --allow-unauthenticated --max-instances 2`, ou la console. Alerte de budget à créer à l'ouverture. L'URL HTTPS et son QR code seront ajoutés au README et au poster une fois le service en ligne.
 
 ## 6. Exploitation : CI/CD, monitoring, incidents
 

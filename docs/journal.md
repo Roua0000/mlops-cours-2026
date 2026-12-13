@@ -34,5 +34,5 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Pilote / copilote :** @Roua0000 (seule, option B)
 - **Fait :** reprise traçable des corrections officielles `upstream/solution/m0` à `m8` (PR #1 à #9, commits « Reprise traçable de la correction officielle ») ; labs rejoués sur mon cluster kind avec les scripts e2e ; `make check-m0` à `make check-m5` verts. Extension `ext/batch-scoring` : Job Kubernetes, tests, ADR-0002.
 - **Bloqué / appris :** SeaweedFS en CrashLoop (variable `S3_PORT` injectée par le Service : `enableServiceLinks: false`) ; webhook KServe qui refuse les `LLMInferenceServiceConfig` (filtrées en mode léger) ; `alpine/git` v2.52 sans `git daemon` (serveur Git de l'e2e du Lab 6) ; `kubectl wait application/…` ambigu avec le CRD Application de KFP (nom complet `applications.argoproj.io`).
-- **Prochaine étape :** checks des Labs 6 à 8 verts, déploiement Cloud Run (projet Google Cloud `tomatoleaf-495419`), rapport et poster, revue croisée des PR avec @majdoub02.
+- **Prochaine étape :** checks des Labs 6 à 8 verts, déploiement Cloud Run (projet Google Cloud `mlops-scoring-credit`), rapport et poster, revue croisée des PR avec @majdoub02.
 

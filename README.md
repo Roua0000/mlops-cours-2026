@@ -29,7 +29,7 @@ l'image ci-dessus > port du conteneur 8000 > « Autoriser l'accès public » > C
 Équivalent en ligne de commande :
 
 ```bash
-gcloud run deploy scoring-api --project tomatoleaf-495419 --region europe-west1 \
+gcloud run deploy scoring-api --project mlops-scoring-credit --region europe-west1 \
   --image ghcr.io/roua0000/mlops-cours-2026/scoring-api:<tag> --port 8000 \
   --allow-unauthenticated --memory 512Mi --max-instances 2
 ```
