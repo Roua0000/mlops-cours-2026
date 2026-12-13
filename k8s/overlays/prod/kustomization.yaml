@@ -10,7 +10,7 @@ resources:
 images:
   - name: scoring-api
     newName: localhost:5001/scoring-api
-    newTag: "2.1.95"
+    newTag: "2.0.0"
 patches:
   - path: canary.yaml
   # Lab 8 : identité minimale de l'API (ServiceAccount de k8s/rbac-scoring.yaml, appliqué
